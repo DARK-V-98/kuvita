@@ -89,6 +89,27 @@ nav .go:hover{background:var(--soft)}
 .gov th{font-weight:600}
 .gov .n{text-align:right;white-space:nowrap}
 
+.steps,.papers,.all ul,.todo{list-style:none;margin:0;padding:0}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px);margin-top:44px}
+.steps img{width:min(100%,290px);border:8px solid var(--bar);border-radius:34px}
+.steps h3{margin-top:22px}
+.steps h3::before,.todo h3::before{counter-increment:s;content:counter(s) ". ";color:var(--green)}
+.steps p,.todo p{margin-top:6px;color:var(--mute)}
+.papers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.4vw,32px);margin-top:44px}
+.papers a{display:block;aspect-ratio:1/.9;overflow:hidden;border:1px solid #c9cbcf;border-radius:4px;background:#fff}
+.papers a:hover,.pair a:hover{border-color:var(--green)}
+.papers img{width:100%}
+.papers b{display:block;margin-top:10px;font-weight:600}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pair a{display:block;border:1px solid #c9cbcf;border-radius:4px;overflow:hidden;aspect-ratio:1/1.15}
+.all{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(20px,3vw,44px);margin-top:40px}
+.all h3{padding-bottom:12px;border-bottom:3px solid var(--green)}
+.all li{padding:10px 0;border-bottom:1px solid var(--line);font-size:16px;line-height:1.4}
+.todo{counter-reset:s;display:grid;gap:22px}
+.todo li{padding-top:18px;border-top:1px solid #a9cfc4}
+.two .act{margin:26px 0 18px}
+.two .lead{margin-top:16px}
+
 .safe{background:var(--bar);color:#fff}
 .safe dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:36px}
 .safe dt{font-weight:600;font-size:20px;border-top:3px solid #4fc3a5;padding-top:16px}
@@ -116,6 +137,7 @@ footer nav a:focus-visible{outline:3px solid #ffb21a;outline-offset:3px}
 .text h2{font-size:23px;margin-top:38px;letter-spacing:-.01em}
 .text p{margin-top:12px}
 
+@media(max-width:1000px){.all{grid-template-columns:1fr 1fr}}
 @media(max-width:860px){
 .hero .in,.two,.faq{grid-template-columns:minmax(0,1fr)}
 .hero .copy{display:contents}
@@ -129,7 +151,9 @@ body{font-size:16px}
 .hero{padding-top:96px}
 nav a{padding:0 12px;font-size:14px}
 nav .opt{display:none}
-.show,.safe dl{grid-template-columns:minmax(0,1fr)}
+.show,.safe dl,.steps,.all{grid-template-columns:minmax(0,1fr)}
+.steps{gap:48px}
+.papers{grid-template-columns:1fr 1fr}
 .show{gap:44px}
 .phone{height:400px;max-width:340px;margin:0 auto}
 .show figcaption{max-width:340px;margin:0 auto}
