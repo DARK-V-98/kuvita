@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuvita: invoice and quotation maker</title>
+<meta name="description" content="Make invoices and quotations on your phone and share them as PDF. Works offline, in any currency, with English, Sinhala and Tamil documents.">
+<meta property="og:title" content="Kuvita: invoice and quotation maker">
+<meta property="og:description" content="Make invoices and quotations on your phone and share them as PDF. Works offline, in any currency.">
+<meta property="og:image" content="assets/share.png">
+<meta name="theme-color" content="#14806a">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Main">
+  <a class="brand" href="#top"><img src="assets/icon.png" alt="" width="32" height="32">Kuvita</a>
+  <a class="opt" href="#features">Features</a>
+  <a class="opt" href="#sri-lanka">Sri Lanka VAT</a>
+  <a href="#questions">Questions</a>
+  <a class="go" href="#join">Join the test</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="in">
+    <div class="copy">
+      <div class="words">
+        <h1>Make an invoice on your phone in about a minute</h1>
+        <p>Kuvita turns your prices into a clean invoice or quotation. Share it as a PDF by WhatsApp or email, even when you made it with no internet.</p>
+        <div class="btns"><a class="btn" href="#join">Join the Android test</a></div>
+      </div>
+      <div class="try" aria-label="Try it on the sample invoice">
+        <div id="cur"><span>Currency</span></div>
+        <div id="lang"><span>Language</span></div>
+        <div id="col"><span>Colour</span></div>
+      </div>
+    </div>
+    <div class="paper" aria-live="polite">
+      <div class="top"><div><div class="biz">Lakmini Print House</div><small>42 Galle Road, Colombo 03</small></div><div class="ttl" data-t="invoice">INVOICE</div></div>
+      <div class="who"><div><small data-t="to">Bill to</small><br><b>Green Leaf Cafe</b><br>Kandy</div><div class="r"><small data-t="no">Number</small> <b>INV-0007</b><br><small data-t="due">Due</small> 24 Dec 2026</div></div>
+      <table>
+        <thead><tr><th data-t="desc">Description</th><th class="n" data-t="qty">Qty</th><th class="n" data-t="amount">Amount</th></tr></thead>
+        <tbody id="rows"><tr><td>Menu cards, A4</td><td class="n">50</td><td class="n">12,500.00</td></tr><tr><td>Shop banner</td><td class="n">1</td><td class="n">8,000.00</td></tr></tbody>
+      </table>
+      <div class="sum"><div><span data-t="sub">Subtotal</span><span id="sub">20,500.00</span></div><div><span data-t="disc">Discount</span><span id="disc">-1,025.00</span></div><div class="tot"><span data-t="total">Total</span><b id="total">Rs. 19,475.00</b></div></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="band" id="features">
+  <div class="in">
+    <h2>From the first price to the last payment</h2>
+    <p class="lead">Everything a small business needs to send a price, get a yes and collect the money.</p>
+    <div class="show">
+      <figure><div class="phone"><img src="assets/home.webp" alt="Kuvita home screen with shortcuts and the amount still to collect" width="600" height="1340" loading="lazy"></div><figcaption><h3>See what you are owed</h3><p>The home screen adds up every unpaid invoice and shows which ones are overdue. Record full or part payments.</p></figcaption></figure>
+      <figure><div class="phone"><img src="assets/templates.webp" alt="Template choices in Kuvita" width="600" height="1340" loading="lazy"></div><figcaption><h3>8 templates, 6 colours</h3><p>Add your own logo and bank details. Choose a full page design, a letterhead or a narrow receipt slip.</p></figcaption></figure>
+      <figure><div class="phone"><img src="assets/docs.webp" alt="List of invoices with their status" width="600" height="1340" loading="lazy"></div><figcaption><h3>Quotation to invoice</h3><p>When the client says yes, turn the quotation into an invoice without typing it again. Then find it by name or number.</p></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band white" id="sri-lanka">
+  <div class="in two">
+    <div>
+      <h2>A tax invoice layout for Sri Lankan VAT</h2>
+      <p class="lead">Turn on "VAT registered" in Settings and Kuvita uses the TAX INVOICE layout for your invoices.</p>
+      <ul class="ticks">
+        <li>Your TIN and the client's TIN, names and addresses</li>
+        <li>Numbers with the year, month and branch code</li>
+        <li>Invoice date and date of supply as MM/DD/YYYY</li>
+        <li>Value before VAT, VAT amount and the total in words</li>
+      </ul>
+      <p>Kuvita prepares the document and does not give tax advice. Check your first invoice with your accountant.</p>
+    </div>
+    <div class="gov" role="img" aria-label="Sample tax invoice in the Sri Lankan layout">
+      <h3>TAX INVOICE</h3>
+      <div class="g">
+        <div>Date: 12/10/2026</div><div>Number: 26DEC_A1_7</div>
+        <div>Supplier's TIN: 100000000<br>Name: <b>Lakmini Print House</b><br>Address: 42 Galle Road, Colombo 03</div>
+        <div>Purchaser's TIN: 200000000<br>Name: <b>Green Leaf Cafe</b><br>Address: 8 Temple Street, Kandy</div>
+      </div>
+      <table>
+        <tr><th>Description</th><th class="n">Qty</th><th class="n">Amount (LKR)</th></tr>
+        <tr><td>Menu cards, A4</td><td class="n">50</td><td class="n">12,500.00</td></tr>
+        <tr><td colspan="2">Total value of supply</td><td class="n">12,500.00</td></tr>
+        <tr><td colspan="2">VAT (18%)</td><td class="n">2,250.00</td></tr>
+        <tr><th colspan="2">Total including tax</th><th class="n">14,750.00</th></tr>
+      </table>
+      <div class="w">Total in words: Sri Lankan Rupee: Fourteen Thousand Seven Hundred and Fifty only</div>
+    </div>
+  </div>
+</section>
+
+<section class="band safe">
+  <div class="in">
+    <h2>Your invoices stay on your phone</h2>
+    <dl>
+      <div><dt>No online account</dt><dd>You choose a 4-digit PIN. Nothing is sent to us, and there are no ads and no tracking.</dd></div>
+      <div><dt>Works with no internet</dt><dd>Make and save documents anywhere. You only need a connection to send them.</dd></div>
+      <div><dt>You hold the backup</dt><dd>Save a backup file to your email or cloud storage. We keep no copy, so this is how you move to a new phone.</dd></div>
+    </dl>
+    <p class="lead" style="color:#d2d4d7">Read the <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+</section>
+
+<section class="band" id="questions">
+  <div class="in faq">
+    <h2>Questions</h2>
+    <div>
+      <details open><summary>Which currencies can I use?</summary><p>More than 150. You pick one when you create your account and can choose a different one for any single document.</p></details>
+      <details><summary>Can I make documents in Sinhala or Tamil?</summary><p>Yes. The labels on the invoice or quotation can be in English, Sinhala or Tamil. The app's own buttons are in English for now.</p></details>
+      <details><summary>What if I forget my PIN?</summary><p>Use the recovery code shown when you created the account or last changed your PIN. Keep it written down somewhere safe. We cannot reset a PIN for you, because your account is only on your phone.</p></details>
+      <details><summary>What if I lose my phone?</summary><p>Install Kuvita on the new phone and choose "Restore from a backup". You need the backup file you saved earlier, so save a new one often.</p></details>
+      <details><summary>Is there an iPhone app?</summary><p>Not yet. Android comes first.</p></details>
+      <details><summary>How do I delete my information?</summary><p>In the app, open Settings and choose "Delete this account". This removes the business, clients and documents from the phone. We have no copy.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band join" id="join">
+  <div class="in two">
+    <div><h2>Help us test Kuvita on Android</h2><p class="lead">Kuvita is being tested before it opens to everyone on Google Play. Email us the Google account address you use on your phone and we will send you a link.</p></div>
+    <div><a class="btn" href="mailto:esystemlk@gmail.com?subject=Join%20the%20Kuvita%20test&body=Please%20add%20this%20Google%20account%20to%20the%20Kuvita%20test%3A%20">Email us to join</a><p>Or write to <a href="mailto:esystemlk@gmail.com">esystemlk@gmail.com</a>. The same address works for help with the app.</p></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="in"><span>© 2026 <a href="https://esystemlk.com">ESYSTEMLK</a></span><nav aria-label="Footer"><a href="privacy.html">Privacy policy</a><a href="mailto:esystemlk@gmail.com">esystemlk@gmail.com</a></nav></div></footer>
+
+<script>
+{
+  // Sample prices in the smallest useful unit of each currency. The totals are worked out below.
+  const CUR = { LKR: ['Rs. ', 250, 8000], USD: ['$', 1.2, 45], INR: ['₹', 80, 2400], AED: ['AED ', 4, 160] };
+  const LANG = {
+    en: ['English', { invoice: 'INVOICE', to: 'Bill to', no: 'Number', due: 'Due', desc: 'Description', qty: 'Qty', amount: 'Amount', sub: 'Subtotal', disc: 'Discount', total: 'Total' }],
+    si: ['සිංහල', { invoice: 'ඉන්වොයිසිය', to: 'ගනුදෙනුකරු', no: 'අංකය', due: 'ගෙවිය යුතු දිනය', desc: 'විස්තරය', qty: 'ප්‍රමාණය', amount: 'මුදල', sub: 'උප එකතුව', disc: 'වට්ටම', total: 'මුළු එකතුව' }],
+    ta: ['தமிழ்', { invoice: 'விலைப்பட்டியல்', to: 'வாடிக்கையாளர்', no: 'இலக்கம்', due: 'செலுத்த வேண்டிய திகதி', desc: 'விவரம்', qty: 'அளவு', amount: 'தொகை', sub: 'துணை மொத்தம்', disc: 'தள்ளுபடி', total: 'மொத்தம்' }],
+  };
+  const COL = { Green: '#14806a', Charcoal: '#2a2b2d', Blue: '#1d5fc2', Purple: '#7a3fd1', Red: '#b3261e' };
+  const pick = { cur: 'LKR', lang: 'en', col: 'Green' };
+  const $ = (id) => document.getElementById(id);
+  const draw = () => {
+    const [sign, card, banner] = CUR[pick.cur];
+    const money = (v) => v.toLocaleString(pick.cur === 'INR' ? 'en-IN' : 'en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    const sub = card * 50 + banner;
+    const off = sub * 0.05;
+    const cells = document.querySelectorAll('#rows td:last-child');
+    cells[0].textContent = money(card * 50);
+    cells[1].textContent = money(banner);
+    $('sub').textContent = money(sub);
+    $('disc').textContent = '-' + money(off);
+    $('total').textContent = sign + money(sub - off);
+    const words = LANG[pick.lang][1];
+    document.querySelectorAll('[data-t]').forEach((x) => { x.textContent = words[x.dataset.t]; });
+    document.querySelector('.paper').style.setProperty('--c', COL[pick.col]);
+    document.querySelectorAll('.try button').forEach((b) => b.setAttribute('aria-pressed', String(pick[b.dataset.k] === b.dataset.v)));
+  };
+  const add = (k, v, text) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.dataset.k = k;
+    b.dataset.v = v;
+    if (k === 'col') { b.className = 'dot'; b.style.setProperty('--d', COL[v]); b.setAttribute('aria-label', v); } else b.textContent = text;
+    b.onclick = () => { pick[k] = v; draw(); };
+    $(k).append(b);
+  };
+  for (const v in CUR) add('cur', v, v);
+  for (const v in LANG) add('lang', v, LANG[v][0]);
+  for (const v in COL) add('col', v);
+  draw();
+}
+</script>
+</body>
+</html>

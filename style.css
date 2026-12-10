@@ -1,0 +1,142 @@
+/* VOICE a product site, plain and confident
+   IDEA the page works like the app: you change the currency, language and colour and the invoice changes
+   PICTURE a full-size live invoice on a green field
+   COLOUR brand green field, light grey ground, white paper, charcoal bar
+   TYPE Geist, the same as the app
+   LAYOUT laptop: words and controls left, invoice right. Phone: words, invoice, controls */
+@font-face{font-family:Geist;src:url(assets/400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Geist;src:url(assets/600.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{color-scheme:light;--bg:#f1f1f2;--card:#fff;--ink:#222325;--mute:#5b5e63;--line:#dedfe2;--green:#14806a;--deep:#0d5c4c;--soft:#dff0eb;--bar:#2a2b2d;--c:#14806a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Geist,system-ui,"Noto Sans Sinhala","Noto Sans Tamil",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(36px,4.6vw,62px);line-height:1.05}
+h2{font-size:clamp(28px,3.2vw,42px);line-height:1.1}
+h3{font-size:20px;line-height:1.3;letter-spacing:-.01em}
+a{color:var(--green)}
+img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:3px solid #ffb21a;outline-offset:3px}
+.band{padding:clamp(48px,7vw,104px) max(5vw,18px)}
+.in{max-width:1180px;margin:0 auto}
+.lead{margin-top:16px;max-width:56ch;color:var(--mute);font-size:18px}
+
+nav{position:fixed;z-index:5;top:14px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:4px;width:max-content;max-width:calc(100vw - 24px);padding:6px;border-radius:99px;background:var(--bar);box-shadow:0 6px 20px #0003}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;color:#fff;text-decoration:none;font-size:15px;white-space:nowrap}
+nav a:hover{background:#ffffff1f}
+nav .brand{gap:9px;padding:0 14px 0 6px;font-weight:600}
+nav .brand img{width:32px;height:32px;border-radius:9px}
+nav .go{background:#fff;color:var(--ink);font-weight:600}
+nav .go:hover{background:var(--soft)}
+
+.hero{background:var(--green);color:#fff;padding:112px max(5vw,18px) clamp(40px,5vw,72px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero p{margin-top:18px;font-size:19px;max-width:44ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 24px;border-radius:99px;background:var(--bar);color:#fff;font-weight:600;text-decoration:none}
+.btn:hover{background:#111}
+.hero .btn{background:#fff;color:var(--ink)}
+.hero .btn:hover{background:var(--soft)}
+.try{margin-top:34px;padding-top:22px;border-top:1px solid #ffffff4d;display:grid;gap:14px}
+.try div{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.try span{flex:0 0 84px;font-size:15px}
+.try button{min-height:44px;padding:0 16px;border:0;border-radius:99px;background:var(--deep);color:#fff;font:600 15px Geist,"Noto Sans Sinhala","Noto Sans Tamil",sans-serif;cursor:pointer}
+.try button:hover{background:#0a4a3d}
+.try button[aria-pressed=true]{background:#fff;color:var(--ink)}
+.try .dot{width:44px;padding:0;background:var(--d);border:3px solid #ffffff80}
+.try .dot:hover{background:var(--d)}
+.try .dot[aria-pressed=true]{background:var(--d);border:5px solid #fff}
+
+.paper{background:#fff;color:#222;border-radius:6px;padding:clamp(20px,3.4vw,44px);font-size:15px;line-height:1.45;box-shadow:14px 14px 0 var(--deep)}
+.paper .top,.paper .who{display:flex;justify-content:space-between;gap:20px}
+.paper .biz{font-size:21px;font-weight:600;line-height:1.2}
+.paper .ttl{font-size:clamp(22px,2.6vw,32px);font-weight:600;line-height:1.1;color:var(--c);text-align:right}
+.paper .top{flex-wrap:wrap}
+.paper .who{margin-top:26px}
+.paper small{font-size:14px;color:#666}
+.paper .r{text-align:right}
+.paper table{width:100%;margin-top:24px;border-collapse:collapse}
+.paper th{background:var(--c);color:#fff;text-align:left;font-weight:600}
+.paper th,.paper td{padding:9px 10px}
+.paper td{border-bottom:1px solid #ddd}
+.paper .n{text-align:right;white-space:nowrap}
+.paper .sum{margin:14px 0 0 auto;width:min(100%,330px)}
+.paper .sum div{display:flex;justify-content:space-between;gap:12px;padding:5px 10px}
+.paper .sum .tot{margin-top:6px;padding:10px;background:var(--c);color:#fff;font-weight:600;font-size:18px}
+.paper .tot b{font-weight:600;white-space:nowrap}
+
+.show{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:44px}
+.show figure{margin:0}
+.phone{height:clamp(380px,42vw,540px);overflow:hidden;border-radius:30px 30px 0 0;border:8px solid var(--bar);border-bottom:0;background:var(--bg)}
+.phone img{width:100%}
+.show figcaption{padding-top:20px;border-top:8px solid var(--bar)}
+.show p,.two p,.faq p{margin-top:8px;color:var(--mute)}
+
+.white{background:var(--card)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.ticks{list-style:none;padding:0;margin-top:24px}
+.ticks li{position:relative;padding:13px 0 13px 38px;border-top:1px solid var(--line)}
+.ticks li::before{content:"";position:absolute;left:6px;top:17px;width:8px;height:15px;border:solid var(--green);border-width:0 3px 3px 0;transform:rotate(42deg)}
+.gov{border:1.5px solid #333;padding:clamp(14px,2.4vw,26px);font-size:14px;line-height:1.45;background:#fff}
+.gov b{font-weight:600}
+.gov h3{width:max-content;margin:0 auto 14px;padding:6px 18px;border:1.5px solid #333;letter-spacing:0}
+.gov .g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.gov .g>div,.gov .w{border:1px solid #333;padding:8px 10px}
+.gov .w{margin-top:8px}
+.gov table{width:100%;margin-top:8px;border-collapse:collapse}
+.gov th,.gov td{border:1px solid #333;padding:7px 9px;text-align:left;font-weight:400}
+.gov th{font-weight:600}
+.gov .n{text-align:right;white-space:nowrap}
+
+.safe{background:var(--bar);color:#fff}
+.safe dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:36px}
+.safe dt{font-weight:600;font-size:20px;border-top:3px solid #4fc3a5;padding-top:16px}
+.safe dd{margin-top:8px;color:#d2d4d7}
+.safe a{color:#7fdcc4}
+
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,80px)}
+details{border-top:1px solid #cfd1d5}
+details:last-child{border-bottom:1px solid #cfd1d5}
+summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:60px;padding:10px 0;font-weight:600;font-size:18px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;font-weight:400;color:var(--green)}
+details[open] summary::after{content:"\2212"}
+details p{margin:0 0 20px;max-width:62ch}
+
+.join{background:var(--soft)}
+footer{padding:36px max(5vw,18px);font-size:15px;color:var(--mute)}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 28px}
+footer nav{all:unset;display:flex;flex-wrap:wrap;gap:8px 24px}
+footer nav a{all:unset;cursor:pointer;color:var(--green);text-decoration:underline}
+footer nav a:focus-visible{outline:3px solid #ffb21a;outline-offset:3px}
+
+.text{max-width:720px;margin:0 auto;padding:120px 18px 72px}
+.text h1{font-size:clamp(32px,4vw,46px)}
+.text h2{font-size:23px;margin-top:38px;letter-spacing:-.01em}
+.text p{margin-top:12px}
+
+@media(max-width:860px){
+.hero .in,.two,.faq{grid-template-columns:minmax(0,1fr)}
+.hero .copy{display:contents}
+.hero .words{order:1}
+.paper{order:2}
+.try{order:3;margin-top:6px}
+.two .first{order:1}
+}
+@media(max-width:700px){
+body{font-size:16px}
+.hero{padding-top:96px}
+nav a{padding:0 12px;font-size:14px}
+nav .opt{display:none}
+.show,.safe dl{grid-template-columns:minmax(0,1fr)}
+.show{gap:44px}
+.phone{height:400px;max-width:340px;margin:0 auto}
+.show figcaption{max-width:340px;margin:0 auto}
+.paper{font-size:13px;box-shadow:8px 8px 0 var(--deep)}
+.paper th,.paper td{padding:8px 6px}
+.paper small{font-size:13px}
+.try span{flex-basis:100%}
+.gov{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
